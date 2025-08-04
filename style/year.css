@@ -1,0 +1,321 @@
+/* shayar style */
+.text-center{
+    text-align: center;
+}
+
+
+/* nav style */
+
+.header{
+    max-width: 1320px;
+  margin: 0 auto;
+}
+
+.nav-header{
+     /* max-width: 1320px; */
+    height: 600px;
+    background-image:url('../images/Banner\ Image.png');
+    border-radius: 16px;
+     
+}
+
+.nav-bar{
+    padding:170px 340px ;
+    justify-content: center;
+}
+
+.nav-title{
+  font-size: 32px;
+  color: rgba(255, 255, 255, 1);
+  
+}
+
+.nav-sub-title{
+font-size: 72px;
+color: rgba(255, 255, 255, 1);
+}
+
+.nav-main{
+   font: 1em sans-serif;
+   max-width: 800px;
+   height: 800px;
+   margin: 0 auto;
+
+}
+
+.nav-main-title{
+    font-size: 88px;
+    font-weight: bold;
+    color: #FF0000;
+    gap:48px;
+}
+
+.nav-description{
+    color: #FF0000;
+}
+
+.nav-main-sub-title{
+    font-size: 48px;
+    font-weight: 800;
+   
+}
+/* main-footer */
+.nav-footer{
+    display: flex;
+    height: 600px;
+    background-image:url('../images/Vectorrr.png');
+    margin-top: 120px;
+    background-repeat: no-repeat;
+}
+
+.nav-container{
+  padding: 119px 138px 214px 115px;
+}
+
+.nav-contant-title{
+    font-size: 64px;
+    font-weight: bold;
+    gap: 24px;
+    color: white;
+}
+
+.nav-container-description{
+    font-size: 18px;
+    color: white;
+}
+.btn{
+  font-size: 20px;
+  font-weight: bold;  
+ 
+ border: none;
+ 
+}
+
+.nav-container-img{
+    max-width: 319px;
+    padding-right: 138px;
+
+}
+
+.details-title{
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 120px;
+    padding: 100px 380px;
+}
+
+.details-sub-title{
+    color: #FF0000;
+}
+
+
+
+.details{
+    max-width: 1320px;
+    margin: 0 auto;
+    background-color: #f5e3e3;
+
+}
+
+.details-btn{
+font-size: 20px;
+font-weight: bold;
+color: white;
+background-color: #FF0000;
+border: none;
+}
+/* cooming-soon */
+.coming-soon{
+    
+    max-width: 1320px;
+  margin: 0 auto;
+}
+
+.coming-soon-container{
+    margin-top: 120px;
+    display: flex;
+}
+
+.coming-soon-contant{
+    margin-right: 70px;
+}
+
+.coming-soon-contant-title{
+    font-size: 24px;
+    color: #FF0000;
+}
+
+.coming-soon-contant-sub-title{
+    font-size: 48px;
+    font-weight: bold;
+    gap: 16;
+}
+
+.coming-soon-contant-description{
+   font-size: 20px;
+   color: rgba(7, 2, 17, 0.6); 
+   /* line-height: 32px; */
+   gap: 22px;
+
+}
+
+.coming-soon-contant-pic{
+    border: 1px solid white;
+    border-radius: 50%;
+    
+}
+.profile{
+    height: 380px;
+    width: 380px;
+   border: 10px solid red;
+   border-radius: 50%;
+   padding: 48px;
+   
+}
+.newyear{
+    margin-left: 110px;
+}
+/* holiday */
+.holiday-sale{
+    margin-top: 120px;
+}
+
+.holiday{
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.holiday-title{
+    font-size: 24px;
+    
+}
+
+.holiday-sub-title{
+    font-size: 72px;
+    line-height: 16px;
+}
+
+.holiday-description{
+  font-size: 20px;
+  line-height: 32px;
+  color:rgba(7, 2, 17, 0.6)
+}
+
+.holiday-banna{
+    display: flex;
+    
+}
+
+.holiday-pic2{
+    width: 305px;
+    height: 305px;
+}
+
+/* portfolio */
+.portfolio{
+    margin-top: 120px;
+}
+
+.our-portfolio{
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.our-portfolio-title{
+    font-size: 24px;
+    color:#FF0000 ;
+}
+
+.our-portfolio-sub-title{
+    font-size: 48px;
+    color: black;
+}
+
+.our-portfolio-description{
+    font-size: 20px;
+    line-height: 32px;
+    color: rgba(7, 2, 17, 0.6);
+}
+
+/* newssletter */
+.subscribe-Newsletter{
+    margin-top: 80px;
+}
+
+.Newsletter{
+    max-width: 1320px;
+    margin: 0 auto;
+    background-color: rgb(211, 197, 224);
+    padding: 20px;
+}
+
+.Newsletter-title{
+    font-size: 48px;
+    gap: 40px;
+}
+
+.Newsletter-description{
+    font-size: 20px;
+    color: rgba(7, 2, 17, 0.6);
+}
+
+.gmail{
+    border: none;
+     padding: 15px;
+     border-radius: 20px;
+     color:rgba(7, 2, 17, 0.3);
+}
+
+.subscribe{
+    border: none;
+ background-color: rgba(255, 0, 0, 1);
+  padding: 15px;
+ color: white;
+ border-radius: 20px;
+ cursor: pointer;
+ gap: 10px;
+}
+
+/* footer */
+.footer{
+    margin-top: 100px;
+    background-color: black;
+    padding: 70px 110px 50px 170px;
+}
+
+.footer-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-nav-title{
+    color: white;
+}
+
+.contact{
+color: white;
+}
+
+.icon{
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+
+.footer-foot{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-foot-title{
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+.f-btn{
+    color: white;
+    background-color: black;
+    border: none;
+}
